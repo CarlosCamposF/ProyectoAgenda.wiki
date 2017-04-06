@@ -5,3 +5,32 @@ La base de datos se utiliza para guardar los datos de los contactos que se creen
   * idcategorias
   * nombre
   * descripcion
+* Tabla departamentos:
+  * iddeparatamento
+  * nombre
+* Tabla direcciones:
+  * iddirecciones
+  * direccion
+  * codPostal
+  * localidad
+  * provincia
+  * idpersona
+* Tabla empleados:
+  * idempleados
+  * codEmpleado
+  * salario
+  * fechaAlta
+  * idDepartamento
+  * idCategoria
+* Tabla personas:
+  * idpersonas
+  * nombre
+  * apellido1
+  * apellido2
+  * dni
+  * fechaNacimiento
+  * idEmpleado
+* Tabla telefonos:
+  * idtelefonos
+  * telefono
+  * idPersona
