@@ -15,11 +15,10 @@ Las clases de esta categoría se crearon mediante Hibernate.
 * Telefono 
 Estos beans están relacionados con las tablas de la [base de datos](https://github.com/CarlosCamposF/ProyectoAgenda/wiki/Base-de-datos) con el mismo nombre y tienen atributos que se corresponden con los campos de cada una de las tablas. Cada uno de estos beans incluye también sus constructores así como métodos _get_ y _set_.  
  
-# Config
+### Config
 Esta carpeta contiene dos clases:
-* ApplicationContextConfig: Esta clase es la encargada de establecer una conexión con la [base de datos](https://github.com/CarlosCamposF/ProyectoAgenda/wiki/Base-de-datos), también establece las propiedades de Hibernate
-
-Estos beans están relacionados con las tablas de la [base de datos](https://github.com/CarlosCamposF/ProyectoAgenda/wiki/Base-de-datos) con el mismo nombre y tienen atributos que se corresponden con los campos de cada una de las tablas. Cada uno de estos beans incluye también sus constructores así como métodos _get_ y _set_.  
+* ApplicationContextConfig: Esta clase es la encargada de establecer una conexión con la [base de datos](https://github.com/CarlosCamposF/ProyectoAgenda/wiki/Base-de-datos), también establece las propiedades de Hibernate y la dirección donde se guardan los archivos jsp y especifica qué clases tienen anotaciones.
+* SpringWebAppInitializer:
 
 ### DAOs
 Las interfaces DAO creadas por Hibernate fueron:
