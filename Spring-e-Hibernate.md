@@ -23,4 +23,5 @@ Estos beans están relacionados con las tablas de la [base de datos](https://git
 * PersonaDAO
 * TelefonoDAO
 
-Como se puede comprobar, por cada una de las clases definidas en el eapartado anterior se creó un DAO. En nustro proyecto solo incluimos métodos en algunos de estos DAOs, dejando los demas vacíos pero con posibilidad de crear métodos en ellos en un futuro.
+Como se puede comprobar, por cada una de las clases definidas en el eapartado anterior se creó un DAO. cada uno de estos DAOs hereda de una interfaz llamada gestorDAO, en la que se crean los métodos para obtener registros de la base de datos, crearlos, actualizarlos y borrarlos.  
+En nustro proyecto solo incluimos métodos en algunos de estos DAOs, dejando los demas vacíos pero con posibilidad de crear métodos en ellos en un futuro.
