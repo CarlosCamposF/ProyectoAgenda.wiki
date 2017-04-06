@@ -12,11 +12,15 @@ Las clases de esta categoría se crearon mediante Hibernate.
 * Direccion
 * Empleado
 * Persona
-* Telefono
+* Telefono  
+# Config
+Esta carpeta contiene dos clases:
+* ApplicationContextConfig: Esta clase es la encargada de establecer una conexión con la [base de datos](https://github.com/CarlosCamposF/ProyectoAgenda/wiki/Base-de-datos), también establece las propiedades de Hibernate
 
 Estos beans están relacionados con las tablas de la [base de datos](https://github.com/CarlosCamposF/ProyectoAgenda/wiki/Base-de-datos) con el mismo nombre y tienen atributos que se corresponden con los campos de cada una de las tablas. Cada uno de estos beans incluye también sus constructores así como métodos _get_ y _set_.  
 
 ### DAOs
+Las interfaces DAO creadas por Hibernate fueron:
 * CategoríaDAO
 * DepartamentoDAO
 * DireccionDAO
@@ -24,5 +28,12 @@ Estos beans están relacionados con las tablas de la [base de datos](https://git
 * PersonaDAO
 * TelefonoDAO
 
-Como se puede comprobar, por cada una de las clases definidas en el eapartado anterior se creó un DAO. cada uno de estos DAOs hereda de una interfaz llamada gestorDAO, en la que se crean los métodos para obtener registros de la [base de datos](https://github.com/CarlosCamposF/ProyectoAgenda/wiki/Base-de-datos), crearlos, actualizarlos y borrarlos.  
-En nustro proyecto solo incluimos métodos propios en algunos de estos DAOs (EmpeadoDAO y PersonaDAO), dejando los demas vacíos pero con posibilidad de crear métodos en ellos en un futuro.
+Como se puede comprobar, por cada una de las clases definidas en el apartado anterior se creó un DAO. cada uno de estos DAOs hereda de una interfaz llamada gestorDAO, en la que se crean los métodos para obtener registros de la [base de datos](https://github.com/CarlosCamposF/ProyectoAgenda/wiki/Base-de-datos), crearlos, actualizarlos y borrarlos.  
+En nustro proyecto solo incluimos métodos propios en algunos de estos DAOs (EmpeadoDAO y PersonaDAO), dejando los demas vacíos pero con posibilidad de crear métodos en ellos en un futuro.  
+Por cada uno de estos DAOs se creó también una clase que implementa los métodos definidos en ellos:  
+* CategoríaDAOimpl
+* DepartamentoDAOimpl
+* DireccionDAOimpl
+* EmpleadoDAOimpl
+* PersonaDAOimpl
+* TelefonoDAOimpl
