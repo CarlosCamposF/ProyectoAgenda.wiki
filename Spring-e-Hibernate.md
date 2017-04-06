@@ -42,4 +42,8 @@ Por cada uno de estos DAOs se creó también una clase que implementa los métod
 * PersonaDAOimpl
 * TelefonoDAOimpl
 
-### Servicios
+### Servicios  
+En esta carpeta se crea una interfaz llamada Service, que define los métodos para mostrar campos de la base de datos, crearlos, modificarlos y borrarlos.  
+Después se crean diferentes interfaces, una por cada uno de los beans enumerados anteriormente, que heredan de la interfaz Service, y por último se crean clases que implementan estas interfaces. Por tanto, las clases e interfaces de esta carpeta son:
+* Interfaces:
+  **asd
