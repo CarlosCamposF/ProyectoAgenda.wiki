@@ -12,4 +12,4 @@ En esta página se muestran todos los datos que contenga la [base de datos](http
 Esta página muestra un formulario con todos los campos que un contacto nuevo puede tener, una vez rellenos estos campos, el botón de submit incluye este nuevo contacto en la [base de datos](https://github.com/CarlosCamposF/ProyectoAgenda/wiki/Base-de-datos).  
 Puesto que algunos de estos campos están configurados como not null, el formulario no se podrá enviar hasta que estén rellenos (atributo required), evitando así posibles errores.
 ### Modificar
-Muestra el mismo formulario que la página Crear con la diferencia de que el botón submit no crea un contacto nuevo en la [base de datos](https://github.com/CarlosCamposF/ProyectoAgenda/wiki/Base-de-datos), sino que actualiza uno ya existente.
+Muestra el mismo formulario que la página Crear con la diferencia de que el botón submit no crea un contacto nuevo en la [base de datos](https://github.com/CarlosCamposF/ProyectoAgenda/wiki/Base-de-datos), si no que actualiza uno ya existente.
