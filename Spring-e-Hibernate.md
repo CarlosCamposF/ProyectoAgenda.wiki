@@ -4,8 +4,9 @@ Spring es un framework para el desarrollo de aplicaciones y contenedor de invers
 Hibernate es una herramienta de mapeo objeto-relacional para java que facilita el mapeo de atributos entre una [base de datos](https://github.com/CarlosCamposF/ProyectoAgenda/wiki/Base-de-datos) relacional y el modelo de objetos de una aplicación, mediante archivos xml o anotaciones en los beans de las entidades que permiten establecer estas relacioens.  
 En nustro proyecto utilizaremos anotaciones en los beans.  
 ***
-Al usar estas tecnologías para crear nuestro proyecto relacionandolo con la base datos, se crearon atomaticamente las siguientes clases:  
-### Beans
+En el proyecto java se crearon las siguientes carpetas:  
+### Beans  
+Las clases de esta categoría se crearon mediante Hibernate.
 * Categoría
 * Departamento
 * Direccion
