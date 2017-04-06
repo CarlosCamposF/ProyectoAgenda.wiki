@@ -13,4 +13,4 @@ Al usar estas tecnologías para crear nuestro proyecto relacionandolo con la bas
 * Persona
 * Telefono
 
-Estos beans se re
+Estos beans están relacionados con las tablas de la [base de datos](https://github.com/CarlosCamposF/ProyectoAgenda/wiki/Base-de-datos) con el mismo nombre y tienen atributos que se corresponden con los campos de cada una de las tablas.
