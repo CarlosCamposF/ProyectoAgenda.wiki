@@ -18,7 +18,10 @@ Estos beans están relacionados con las tablas de la [base de datos](https://git
 ### Config
 Esta carpeta contiene dos clases:
 * ApplicationContextConfig: Esta clase es la encargada de establecer una conexión con la [base de datos](https://github.com/CarlosCamposF/ProyectoAgenda/wiki/Base-de-datos), también establece las propiedades de Hibernate y la dirección donde se guardan los archivos jsp y especifica qué clases tienen anotaciones.
-* SpringWebAppInitializer:
+* SpringWebAppInitializer: Esta clase implementa la anterior y configura el ServletContext.
+
+### Controllers
+Esta carpeta contiene una única calse llamada PersonaControllers, esta clase establece la respuesta a cada una de las peticiones que se realicen desde la web (crear un contacto, borrarlo, modificarlo, mostrar una lista de contactos o un contacto concreto).
 
 ### DAOs
 Las interfaces DAO creadas por Hibernate fueron:
@@ -38,3 +41,5 @@ Por cada uno de estos DAOs se creó también una clase que implementa los métod
 * EmpleadoDAOimpl
 * PersonaDAOimpl
 * TelefonoDAOimpl
+
+### Servicios
